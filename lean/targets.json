@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-201146-0BA0-GirardPlagneThreeDimensionalBoxExtremalSequenceUniqueness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $m\\ge 2$, put $B_m=\\{-m,-m+1,\\ldots,m\\}^3\\subseteq\\mathbb Z^3$. Define $T(m)$ by the following tables. The left column gives a vector and the right column its multiplicity.\n\nWhen $m$ is odd, use\n\n$$\n\\begin{array}{c|c}\n(-m,-m,-m) & 4m^3-8m^2+5m-2\\\\\n(-m,m-1,m) & 4m^3-2m^2+2m\\\\\n(m,-m,m-2) & 4m^3-2m^2+m\\\\\n(m-1,m,-m) & 4m^3-4m^2+2m\n\\end{array}\n$$\n\nWhen $m$ is even, use\n\n$$\n\\begin{array}{c|c}\n(-m,-m,-m) & 4m^3-6m^2+4m-1\\\\\n(-m,m-1,m) & 4m^3-4m^2+2m\\\\\n(m,-(m-1),m-1) & 4m^3-2m^2+m\\\\\n(m-1,m,-m) & 4m^3-4m^2+m\n\\end{array}\n$$\n\nProve that for every such $m$, a sequence over $B_m$ is a minimal zero-sum sequence of maximum length if and only if it can be obtained from $T(m)$ by applying the same cube symmetry to all terms and reordering them. A cube symmetry consists of a permutation of the three coordinates and an independent choice of sign for each coordinate. The maximum is taken over all minimal zero-sum sequences over $B_m$, with arbitrary support size.",
+          "title": "Girard–Plagne conjecture on the uniqueness of longest minimal zero-sum sequences in three-dimensional boxes",
+          "value": "Classifies the longest minimal zero-sum sequences in three-dimensional integer cubes for every radius at least two, up to cube symmetries and reordering."
+        },
+        "zh": {
+          "statement": "对每个整数 $m\\ge 2$，令 $B_m=\\{-m,-m+1,\\ldots,m\\}^3\\subseteq\\mathbb Z^3$。按下表定义 $T(m)$。左栏给出向量，右栏给出它出现的次数。\n\n当 $m$ 为奇数时，取\n\n$$\n\\begin{array}{c|c}\n(-m,-m,-m) & 4m^3-8m^2+5m-2\\\\\n(-m,m-1,m) & 4m^3-2m^2+2m\\\\\n(m,-m,m-2) & 4m^3-2m^2+m\\\\\n(m-1,m,-m) & 4m^3-4m^2+2m\n\\end{array}\n$$\n\n当 $m$ 为偶数时，取\n\n$$\n\\begin{array}{c|c}\n(-m,-m,-m) & 4m^3-6m^2+4m-1\\\\\n(-m,m-1,m) & 4m^3-4m^2+2m\\\\\n(m,-(m-1),m-1) & 4m^3-2m^2+m\\\\\n(m-1,m,-m) & 4m^3-4m^2+m\n\\end{array}\n$$\n\n证明对每个这样的 $m$，$B_m$ 中的序列是长度最大的极小零和序列，当且仅当它可通过对 $T(m)$ 的每一项施加同一个立方体对称变换，再重排各项得到。立方体的对称变换由三个坐标的置换和各坐标独立变号组成。最大长度在 $B_m$ 中所有极小零和序列中比较，支撑大小任意。",
+          "title": "Girard–Plagne 关于三维整数盒中最长极小零和序列唯一性的猜想",
+          "value": "对半径至少为二的每个三维整数立方体，在立方体对称和项重排的意义下分类所有长度最大的极小零和序列。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Benjamin Girard",
+          "Alain Plagne"
+        ],
+        "locator": "Section Two, printed page four, uniqueness clause in the opening paragraph. Section Four, proof of Theorem Three, odd-radius construction on printed page fourteen and even-radius construction on printed pages sixteen and seventeen.",
+        "path": "README.md",
+        "prior_credit": "Benjamin Girard and Alain Plagne posed the uniqueness conjecture and gave the odd- and even-radius constructions in their paper.",
+        "revision": "dc381de078930061641f240e4af74c3fe706b03b",
+        "sha256": "88fecf64e0cfaa5d033ba8229eb357dec81d046a013aa071a63f6c3097e87a56"
+      },
+      "state": "preparing",
+      "target_digest": "5d56184652d87a0b942a6f2126b5f2134efca0471c8085e872b93d43a6102372"
+    }
+  }
 }
