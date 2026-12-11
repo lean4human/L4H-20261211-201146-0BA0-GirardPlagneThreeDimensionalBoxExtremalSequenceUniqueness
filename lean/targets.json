@@ -24,6 +24,30 @@
           "value": "对半径至少为二的每个三维整数立方体，在立方体对称和项重排的意义下分类所有长度最大的极小零和序列。"
         }
       },
+      "review": {
+        "boundary_cases": "The cube includes both endpoints in each coordinate. Radius two uses the even construction and radius three is the first odd case. The zero vector is a valid singleton sequence and an empty sequence is excluded.",
+        "correspondence": {
+          "conclusion": "A sequence is a longest minimal zero-sum sequence exactly when a single signed coordinate permutation carries the appropriate construction to its multiset of terms.",
+          "correspondence": "The frozen manuscript has the same two construction tables as the publication. The Lean branches preserve the eight vector and count pairings while count equality implements reordering.",
+          "definitions": "Section One defines finite sequences, support, vector sum, minimality and the Davenport constant. Lean realizes those definitions using natural multiplicities on integer triples.",
+          "hypotheses": "Theorem Three has integer radius at least two. The even and odd constructions in Section Four are used according to parity, and all competitors must lie in the same closed cube.",
+          "reviewer": "site-review-aX-vlYisCrvv6GRIpPGvKkPT6Po7CPTIT9UF3PFTUwQ",
+          "scope": "The unrestricted three-dimensional classification is the first paragraph of page four. Theorem Three concerns support size four and the conjecture at the end of page four concerns a fixed-support limit in arbitrary positive dimension.",
+          "source_statement": "Section Two, page four, conjectures that the two constructions attain the unrestricted maximum and are essentially unique up to symmetry and reordering. This target formalizes the uniqueness clause through the equivalence with membership in the constructed orbit."
+        },
+        "dependencies": "The mathematical scope follows from the definitions on pages one and two, Theorem Three on page three, the conjectural wording on page four and the parity constructions on pages fourteen through seventeen. The target imports Mathlib for its underlying representations.",
+        "domains": "Radii are natural numbers at least two, which coincide with the allowed integer radii. Vectors are triples of integers. Candidates and competitors have natural multiplicities with finite support.",
+        "evidence": {
+          "audit_sha256": "7780ebbdf8c812d0b713a3e986c4c869e69ccb597e641ea5abd6ef561c57d111",
+          "owner_pull_request": 1,
+          "proposal_sha256": "af494b605aae7fddb8785625d54fc8c0466983cd79b4a7554669ebca0deda426"
+        },
+        "nonvacuity": "The identity symmetry produces the original sequence at every allowed radius, so the reverse implication requires actual attainment. The origin also supplies a candidate for the maximum-length comparison.",
+        "preparer": "site-publication-dc381de078930061641f240e4af74c3fe706b03b",
+        "reviewer": "site-review-aX-vlYisCrvv6GRIpPGvKkPT6Po7CPTIT9UF3PFTUwQ",
+        "source_sha256": "88fecf64e0cfaa5d033ba8229eb357dec81d046a013aa071a63f6c3097e87a56",
+        "target_digest": "5d56184652d87a0b942a6f2126b5f2134efca0471c8085e872b93d43a6102372"
+      },
       "source": {
         "authors": [
           "Benjamin Girard",
@@ -35,7 +59,7 @@
         "revision": "dc381de078930061641f240e4af74c3fe706b03b",
         "sha256": "88fecf64e0cfaa5d033ba8229eb357dec81d046a013aa071a63f6c3097e87a56"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5d56184652d87a0b942a6f2126b5f2134efca0471c8085e872b93d43a6102372"
     }
   }
