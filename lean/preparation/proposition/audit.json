@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The coordinate test includes both endpoints and the radius quantifier starts at two as in Theorem Three.",
+      "clause": "radius-and-box",
+      "conclusion": "Every term represented in the support lies in the closed integer cube, so the same box is used for testing candidates and competitors.",
+      "definitions": "A vector is a function from the three coordinate indices to the integers. The bound on its absolute values describes the third Cartesian power of the integer interval.",
+      "dependencies": "The integer coercion preserves the order bound and the three-coordinate index set is the same one used for the symmetry action.",
+      "hypotheses": "The radius bound is explicit before the integer coercion and applies to the entire equivalence for each radius.",
+      "nonvacuity": "The cube contains the origin and its corners at each allowed radius, so it admits sequences and includes the tabulated corner vectors.",
+      "quantifiers": "The outer natural radius ranges over exactly the integers at least two, and each supported vector is checked at all three coordinate indices.",
+      "scope_and_credit": "The cube notation comes from Girard and Plagne's interval convention on page one and the radius bound from Theorem Three on page three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two occurrences of one vector contribute twice to the length but occupy one support position. The empty representative has all counts zero.",
+      "clause": "sequence-and-length",
+      "conclusion": "Finite lists up to order and finite multiplicity assignments describe the same sequences for the sum, support and length comparisons.",
+      "definitions": "A count records all occurrences of one vector. Its support consists of vectors with positive count and summing the counts gives the list length.",
+      "dependencies": "Length uses a sum over the finite support with the count as summand. The vector sum uses the same counts as integer scalar multipliers.",
+      "hypotheses": "Only vectors with positive count must satisfy the coordinate bound. Finite support permits any finite number of terms with repetitions.",
+      "nonvacuity": "Every finite assignment can be realized by listing each supported vector the specified number of times, so the representation includes all relevant lists.",
+      "quantifiers": "Each candidate is a finitely supported assignment of natural counts indexed by three-dimensional integer vectors.",
+      "scope_and_credit": "These definitions implement Girard and Plagne's page one sequence, length and support conventions for the three-dimensional conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty sequence is excluded. The singleton consisting of the zero vector qualifies because it has no nonempty proper subsequence.",
+      "clause": "minimal-zero-sum",
+      "conclusion": "A candidate is minimal exactly when each nonempty proper subsequence has nonzero total. The count of each vector in that subsequence gives the pointwise bound.",
+      "definitions": "The scalar weight of a vector is its natural multiplicity viewed as an integer. Summing these weighted vectors is the vector sum of the sequence.",
+      "dependencies": "For any allowed subassignment one can select the stated number of occurrences of every vector. Thus pointwise order covers every possible index subset up to multiplicities.",
+      "hypotheses": "The candidate must be nonempty, all its terms must lie in the box and its total must be zero before minimality is tested.",
+      "nonvacuity": "The singleton zero vector supplies a qualifying sequence at every allowed radius. Theorem Three supplies longer examples with four support vectors.",
+      "quantifiers": "The no-subsequence condition checks every count assignment bounded pointwise by the candidate and excludes the empty and full assignments.",
+      "scope_and_credit": "Page one gives the minimality definition and page fifteen, including equation twelve, uses upper bounds on selected multiplicities for the odd construction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first permitted odd radius is three. The counts are forty-nine, ninety-six, ninety-three and seventy-eight in table order.",
+      "clause": "odd-construction",
+      "conclusion": "The four rows retain the order and pairing of the vectors and counts on page fourteen, including the third vector with last coordinate two below the radius.",
+      "definitions": "The branch sums four singleton count assignments. Each vector and its integer polynomial matches the corresponding row in the odd table.",
+      "dependencies": "The coordinate permutations and sign choices act on each singleton before they are added. Converting its positive integer count to a natural preserves the count.",
+      "hypotheses": "An odd radius under the shared bound is at least three. All four vectors lie in the cube and their multiplicities are positive.",
+      "nonvacuity": "At any allowed odd radius the first count has a nonnegative cubic-minus-quadratic part and a positive remaining term. The other three counts are positive at those radii as well.",
+      "quantifiers": "The else branch covers each odd natural radius under the outer lower bound since its remainder upon division by two is nonzero.",
+      "scope_and_credit": "Girard and Plagne specify this construction in the proof of Theorem Three on page fourteen and prove its minimal zero-sum property on pages fifteen and sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At radius two the third vector is two, minus one, one, and the four counts are fifteen, twenty, twenty-six and eighteen.",
+      "clause": "even-construction",
+      "conclusion": "The first three rows match the even construction on page sixteen. The fourth matches the vector and its multiplicity at the top of page seventeen.",
+      "definitions": "The branch assigns four counts to the four vectors of the even table. In the third vector, the second coordinate is the negative of one less than the radius.",
+      "dependencies": "The same signed coordinate permutation is applied to all four vectors. Each allowed transformation is bijective on the cube and carries the four distinct terms to four distinct terms.",
+      "hypotheses": "Each row uses integer coordinates and a positive integer count under the even radius bound, so converting the counts to naturals preserves all four.",
+      "nonvacuity": "The first count equals twice the squared radius times twice the radius less three, plus four times the radius less one. Both parts are positive at the allowed radii.",
+      "quantifiers": "The equality of the remainder to zero activates the even branch for every even radius, beginning at two.",
+      "scope_and_credit": "The even construction is due to Girard and Plagne in the proof of Theorem Three on pages sixteen and seventeen. They give its length and leave the analogous minimality argument to the reader.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Identity and individual coordinate reflections are included. A permutation with all signs unchanged is also allowed, and each sign choice is permitted for every permutation.",
+      "clause": "uniform-cube-symmetry",
+      "conclusion": "The equality to the transformed count assignment identifies exactly the sequences obtained by applying that single symmetry and then reordering terms.",
+      "definitions": "The transform reads the permuted input coordinate and, according to the corresponding output sign choice, retains or negates it.",
+      "dependencies": "Reordering is represented by equality of counts. The same function acts on each singleton in both parity branches, and injectivity preserves multiplicity.",
+      "hypotheses": "A signed coordinate permutation preserves the absolute-coordinate bound and acts additively and bijectively on the lattice of vectors.",
+      "nonvacuity": "Identity and the all-false sign choice yield the original construction at each allowed radius, giving an explicit member of the specified orbit.",
+      "quantifiers": "The conclusion uses one permutation of all three coordinates and one independent Boolean sign choice for each coordinate, shared by the whole sequence.",
+      "scope_and_credit": "Page four asks for uniqueness up to symmetries and reordering. Signed coordinate permutations are the cube counterpart of the coordinate swaps and reflections described on page six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equal lengths are permitted and all tied sequences must be classified. The proposition covers radius two, the first odd radius three and every larger radius.",
+      "clause": "extremal-classification",
+      "conclusion": "The forward direction classifies every maximizer. The reverse direction asserts that every sequence in the orbit is minimal zero-sum and attains the unrestricted maximum.",
+      "definitions": "The left side combines minimal zero sum with a weak length upper bound for each competitor. The right side is membership in the constructed sequence's orbit.",
+      "dependencies": "The classification uses the paper's explicit parity constructions, additive symmetries and the length of the unrestricted family. The fixed-support asymptotic does not establish this equivalence.",
+      "hypotheses": "The comparison imposes no support cardinality condition on competitors. The same definition of minimal zero sum constrains both the candidate and its competitors.",
+      "nonvacuity": "The orbit contains the identity image. If the equivalence holds, this image attains the maximum, so the target includes attainment rather than a universal claim over possibly absent maximizers.",
+      "quantifiers": "After fixing any allowed radius, the equivalence is asserted for every candidate, and its maximality compares it with every minimal zero-sum competitor in that same cube.",
+      "scope_and_credit": "The first paragraph on page four is the original conjecture by Girard and Plagne. Its uniqueness clause is formalized together with extremality of the constructed orbit as required by the equivalence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "af494b605aae7fddb8785625d54fc8c0466983cd79b4a7554669ebca0deda426",
+  "repository": "lean4human/L4H-20261211-201146-0BA0-GirardPlagneThreeDimensionalBoxExtremalSequenceUniqueness",
+  "reviewer_operation": "site-review-aX-vlYisCrvv6GRIpPGvKkPT6Po7CPTIT9UF3PFTUwQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page four explicitly proposes extremality of the constructions and uniqueness up to symmetries and reordering. The manuscript defines the closed cubic domain and admissible sequences, specifies both constructions in full, and states the equivalence with unrestricted extremality. Each of these obligations has a frozen source and Lean anchor. Page three sets the radius threshold. The construction proof and the reported finite equality check are about the bound for support size four. Theorem Five and the fixed-support limit question address asymptotic behavior and have separate scope.",
+  "source_digest": "88fecf64e0cfaa5d033ba8229eb357dec81d046a013aa071a63f6c3097e87a56",
+  "target_id": "proposition"
+}
